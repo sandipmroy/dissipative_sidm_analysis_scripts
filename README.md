@@ -1,6 +1,6 @@
 # Dissipative SIDM analysis
 
-These Jupyter notebooks form the basis of the analysis presented in **(INSERT PAPER REFERENCE HERE)**. Specifically, they explore how weak dissipation accelerates gravothermal core collapse in self-interacting dark matter (SIDM) halos. They compare three cooling models: fixed energy loss (FEL), dark-fermion bremsstrahlung, and atomic dark matter (ADM). The analysis spans cooling curves, collapse times in isolated halo simulations, and the fraction of core-collapsed subhalos in a Milky Way–mass host. Some notebookes are purely theoretical and require no input simulations while others do require fluid simulations which can be downloaded online at [this Zenodo record](https://zenodo.org/records/24326315). All figures in **(PAPER REFERENCE)** can be reproduced using these notebooks and the simulation data. 
+These Jupyter notebooks form the basis of the analysis presented in **(INSERT PAPER REFERENCE HERE)**. Specifically, they explore how weak dissipation accelerates gravothermal core collapse in self-interacting dark matter (SIDM) halos. They compare three cooling models: fixed energy loss (FEL), dark-fermion bremsstrahlung, and atomic dark matter (ADM). The analysis spans cooling curves, collapse times in isolated halo simulations, and the fraction of core-collapsed subhalos in a Milky Way–mass host. Some notebookes are purely theoretical and require no input simulations while others do require fluid simulations which can be downloaded online at [this Zenodo record](https://zenodo.org/records/24326315). The fluid simulation code is online at [this GitHub repository](https://github.com/sandipmroy/gravothermal_dissipative). All figures in **(PAPER REFERENCE)** can be reproduced using these notebooks and the simulation data. 
 
 ## Notebooks
 
@@ -35,9 +35,9 @@ If you want to reproduce the analysis from **(INSERT PAPER REFERENCE HERE)**, th
 
 To export figures, update the output path in the relevant plotting cell and set `savefig_bool = True`. Create the destination directory first.
 
-## Gravothermal fluid simulation output format
+## Gravothermal fluid simulations
 
-The fluid simulation files can be accessed at [this Zenodo record](https://zenodo.org/records/24326315). The analysis code has hardcoded file locations, so those will need to be changed to wherever you place the simulation files on your local system.
+The fluid simulation files can be accessed at [this Zenodo record](https://zenodo.org/records/24326315) while the simulation code can be found at [this GitHub repository](https://github.com/sandipmroy/gravothermal_dissipative). The analysis code has hardcoded file locations, so those will need to be changed to wherever you place the simulation files on your local system.
 
 ## SASHIMI-SIDM
 
